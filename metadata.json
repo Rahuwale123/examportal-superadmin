@@ -1,0 +1,5 @@
+{
+  "name": "Super Admin Panel",
+  "description": "A clean, Notion-style admin dashboard for managing clients, exams, and analytics.",
+  "requestFramePermissions": []
+}
